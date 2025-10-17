@@ -1,0 +1,19 @@
+<mvc:View controllerName="logaligroup.invoicesodata.controller.App"
+    displayBlock="true"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Shell id="idShell">
+        <App id="idApp">
+            <pages>
+                <Page id="idPage" title="{i18n>appTitle}">
+                    <content>
+                       
+                        <mvc:XMLView id="idXMLListView" viewName="logaligroup.invoicesodata.view.AppNorth"/>
+                       
+                        
+                    </content>  
+                </Page>
+            </pages>
+        </App>
+    </Shell>
+</mvc:View>
